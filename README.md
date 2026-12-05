@@ -1,4 +1,4 @@
-[ <p align="center">
+ <p align="center">
   <img src="https://raw.githubusercontent.com/CookyHD/Cookycord/3fa5bb04fbe10c406ea47f8d83af1404abb0f8a5/res/texture/icon.svg" alt="Cookycord Logo" width="256">
 </p>
 
@@ -15,6 +15,18 @@
 **Cookycord** is a tool that lets you view and showcase custom Discord Rich Presence (RPC).
 
 Made entirely with the Godot Engine.
+
+
+### Requirements
+
+To use Cookycord, you need your own Discord Application ID.
+
+You can create one through the [Discord Developer Portal](https://discord.com/developers/applications).
+
+1. Create a new application.
+2. Open **General Information**.
+3. Copy your **Application ID**.
+4. Enter it into Cookycord.
 
 ### App Preview
 
@@ -45,4 +57,3 @@ Made entirely with the Godot Engine.
 <p align="center">
   <em>Made by ATrueCooky~</em>
 </p>
-](https://github.com/CookyHD/Cookycord)
