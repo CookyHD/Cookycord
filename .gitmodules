@@ -1,0 +1,3 @@
+[submodule "discord-rich-presence-godot"]
+	path = discord-rich-presence-godot
+	url = https://github.com/SlayHorizon/discord-rich-presence-godot
