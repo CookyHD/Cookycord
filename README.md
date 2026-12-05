@@ -1,4 +1,4 @@
- <p align="center">
+[ <p align="center">
   <img src="https://raw.githubusercontent.com/CookyHD/Cookycord/3fa5bb04fbe10c406ea47f8d83af1404abb0f8a5/res/texture/icon.svg" alt="Cookycord Logo" width="256">
 </p>
 
@@ -45,3 +45,4 @@ Made entirely with the Godot Engine.
 <p align="center">
   <em>Made by ATrueCooky~</em>
 </p>
+](https://github.com/CookyHD/Cookycord)
