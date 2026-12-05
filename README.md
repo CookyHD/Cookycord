@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/CookyHD/Cookycord/3fa5bb04fbe10c406ea47f8d83af1404abb0f8a5/res/texture/icon.svg" alt="Cookycord Logo" width="256">
 </p>
 
-<h1 align="center" style="color: #009bff">Cookycord</h1>
+<h1 align="center" style="color: #009bff">Cookycord!</h1>
 
 <p align="center">
   <strong>A simple tool for viewing and showcasing custom Discord Rich Presence.</strong>
