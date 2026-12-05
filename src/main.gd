@@ -149,7 +149,7 @@ func saveSlot(id:int) -> void:
 		"ButtonLabel": ButtonLabel.text,
 		"ButtonURL": ButtonURL.text,
 		"Hourglass": Hourglass.button_pressed
-	})
+	}, "\t")
 	file.store_string(json)
 	file.close()
 	
@@ -170,7 +170,7 @@ func saveSettings() -> void:
 		"CurrentSaveSlot": CurrentSaveSlot,
 		"TimeOffset": TimeOffset.value,
 		"AppID": AppID.text,
-	})
+	}, "\t")
 	file.store_string(json)
 	file.close()
 
