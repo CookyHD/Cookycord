@@ -2,6 +2,7 @@
 .editorconfig
 **.tmp
 src/discord.gd
+src/discord.gd.uid
 bin/*
 settings.json
 slot1.json
