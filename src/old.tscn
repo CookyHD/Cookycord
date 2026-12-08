@@ -1,12 +1,10 @@
-[gd_scene format=3 uid="uid://daxmvs3cs7t2u"]
+[gd_scene format=3 uid="uid://dl4bebjhby2ia"]
 
-[ext_resource type="Script" uid="uid://dcbaqkifc4ua6" path="res://src/circle.gd" id="1_eewff"]
-[ext_resource type="Script" uid="uid://b5dfnmjuakw5o" path="res://src/main.gd" id="1_ig7tw"]
-[ext_resource type="Theme" uid="uid://dwys0x3d7cy2y" path="res://res/window_buttons.tres" id="2_rlaii"]
-[ext_resource type="Texture2D" uid="uid://xgl14u57wgyp" path="res://res/texture/minimize.svg" id="3_5mrjc"]
-[ext_resource type="Script" uid="uid://bgm5etetia1yj" path="res://src/icon.gd" id="3_kmhfv"]
-[ext_resource type="Texture2D" uid="uid://cs3p8y8sq3utr" path="res://res/texture/close.svg" id="4_kf8lf"]
-[ext_resource type="Texture2D" uid="uid://bqtaxnoap8ask" path="res://res/texture/icon.svg" id="6_rlaii"]
+[ext_resource type="Script" uid="uid://bc85xmi0f48wu" path="res://src/old.gd" id="1_1k2w7"]
+[ext_resource type="Script" uid="uid://dcbaqkifc4ua6" path="res://src/classes/circle.gd" id="1_eewff"]
+[ext_resource type="Theme" uid="uid://dwys0x3d7cy2y" path="res://res/themes/window_buttons.tres" id="2_rlaii"]
+[ext_resource type="Script" uid="uid://bgm5etetia1yj" path="res://src/classes/icon.gd" id="3_kmhfv"]
+[ext_resource type="Texture2D" uid="uid://bqtaxnoap8ask" path="res://res/texture/icon/icon.svg" id="6_rlaii"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kf8lf"]
 bg_color = Color(0.60784316, 0.09803922, 0.09803922, 0.60784316)
@@ -21,7 +19,7 @@ font_color = Color(0, 0.60784316, 1, 1)
 font_color = Color(0.6117647, 0.6117647, 0.6117647, 1)
 
 [node name="Main" type="Node" unique_id=1226601915]
-script = ExtResource("1_ig7tw")
+script = ExtResource("1_1k2w7")
 
 [node name="Control" type="Control" parent="." unique_id=950203641]
 layout_mode = 3
@@ -67,7 +65,6 @@ custom_maximum_size = Vector2(32, 32)
 layout_mode = 2
 focus_mode = 0
 theme = ExtResource("2_rlaii")
-icon = ExtResource("3_5mrjc")
 expand_icon = true
 
 [node name="Close" type="Button" parent="Control/Window/HBoxContainer" unique_id=880284785]
@@ -78,7 +75,6 @@ focus_mode = 0
 theme = ExtResource("2_rlaii")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_kf8lf")
 theme_override_styles/hover = SubResource("StyleBoxFlat_5mrjc")
-icon = ExtResource("4_kf8lf")
 expand_icon = true
 
 [node name="VBoxContainer1" type="VBoxContainer" parent="Control" unique_id=635802952]

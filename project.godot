@@ -21,20 +21,16 @@ config/icon="uid://bqtaxnoap8ask"
 [display]
 
 window/size/viewport_width=512
-window/size/viewport_height=512
+window/size/viewport_height=770
 window/size/resizable=false
 window/size/borderless=true
-window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
+window/subwindows/embed_subwindows=false
+window/stretch/aspect="ignore"
 window/vsync/vsync_mode=0
 
 [editor]
 
 run/main_run_args="--text bla bla bla --image test"
-
-[gui]
-
-theme/custom="uid://crfu2ea3ygmxa"
 
 [input]
 
@@ -53,4 +49,4 @@ common/physics_ticks_per_second=1
 [rendering]
 
 rendering_device/driver.windows="d3d12"
-environment/defaults/default_clear_color=Color(0.09803922, 0.09803922, 0.09803922, 1)
+renderer/rendering_method="gl_compatibility"

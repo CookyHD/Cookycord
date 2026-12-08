@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cs3p8y8sq3utr"
-path="res://.godot/imported/close.svg-d0a874cd1bf1688475b15438c4a552c9.ctex"
+uid="uid://po1g055u42qr"
+path="res://.godot/imported/to_tray.svg-213d9db07c004caec6b15ccfdf7f8b53.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://res/texture/close.svg"
-dest_files=["res://.godot/imported/close.svg-d0a874cd1bf1688475b15438c4a552c9.ctex"]
+source_file="res://res/texture/button/to_tray.svg"
+dest_files=["res://.godot/imported/to_tray.svg-213d9db07c004caec6b15ccfdf7f8b53.ctex"]
 
 [params]
 

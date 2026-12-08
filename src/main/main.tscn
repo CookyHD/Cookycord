@@ -1,0 +1,144 @@
+[gd_scene format=3 uid="uid://daxmvs3cs7t2u"]
+
+[ext_resource type="Script" uid="uid://b5dfnmjuakw5o" path="res://src/main/main.gd" id="1_jkpqq"]
+[ext_resource type="Script" uid="uid://ctwktaes7yxuw" path="res://src/main/github_updater.gd" id="2_erw1m"]
+[ext_resource type="Script" uid="uid://cyvrpnkec8nu3" path="res://src/main/settings.gd" id="2_ibsor"]
+[ext_resource type="Script" uid="uid://ceoepylpqa6p5" path="res://src/main/discord.gd" id="2_jqarl"]
+[ext_resource type="Script" uid="uid://cio7h4hgs6j17" path="res://src/main/tray.gd" id="3_30cu5"]
+[ext_resource type="Script" uid="uid://snhukh8qr8qx" path="res://src/main/slot_manager.gd" id="3_hc2u7"]
+[ext_resource type="Script" uid="uid://y7fjid1ya573" path="res://src/main/local_image.gd" id="4_frqgp"]
+[ext_resource type="Script" uid="uid://43txsg82280p" path="res://src/main/file_browser.gd" id="6_jqarl"]
+[ext_resource type="Script" uid="uid://cfspd1xl5wv5e" path="res://src/main/window.gd" id="6_km7bn"]
+[ext_resource type="Texture2D" uid="uid://po1g055u42qr" path="res://res/texture/button/to_tray.svg" id="7_erw1m"]
+[ext_resource type="Texture2D" uid="uid://b6hy6imokn5p8" path="res://res/texture/button/close.svg" id="8_w0wra"]
+[ext_resource type="Script" uid="uid://bgm5etetia1yj" path="res://src/classes/icon.gd" id="9_ibsor"]
+[ext_resource type="Texture2D" uid="uid://bqtaxnoap8ask" path="res://res/texture/icon/icon.svg" id="10_hc2u7"]
+[ext_resource type="Script" uid="uid://dduaqk64ekrsc" path="res://src/main/overlay.gd" id="15_nqfqj"]
+
+[node name="Main" type="Node" unique_id=1226601915]
+script = ExtResource("1_jkpqq")
+
+[node name="Settings" type="Node" parent="." unique_id=1006144238]
+script = ExtResource("2_ibsor")
+
+[node name="SlotManager" type="Node" parent="." unique_id=1656148333]
+script = ExtResource("3_hc2u7")
+
+[node name="GithubUpdater" type="Node" parent="." unique_id=93281931]
+script = ExtResource("2_erw1m")
+
+[node name="Discord" type="Node" parent="." unique_id=466025767]
+script = ExtResource("2_jqarl")
+
+[node name="SystemTray" type="StatusIndicator" parent="." unique_id=1697749670]
+script = ExtResource("3_30cu5")
+
+[node name="LargeLocalImage" type="Node" parent="." unique_id=814306028]
+script = ExtResource("4_frqgp")
+
+[node name="SmallLocalImage" type="Node" parent="." unique_id=1557390962]
+script = ExtResource("4_frqgp")
+
+[node name="Filebrowser" type="FileDialog" parent="." unique_id=351384666]
+oversampling_override = 1.0
+script = ExtResource("6_jqarl")
+
+[node name="WindowBar" type="Control" parent="." unique_id=1216428064]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("6_km7bn")
+
+[node name="Background" type="ColorRect" parent="WindowBar" unique_id=1622040594]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.05882353, 0.05882353, 0.05882353, 1)
+
+[node name="Bar" type="ColorRect" parent="WindowBar" unique_id=141670049]
+custom_minimum_size = Vector2(512, 32)
+layout_mode = 0
+offset_right = 512.0
+offset_bottom = 32.0
+mouse_filter = 2
+color = Color(0.09803922, 0.09803922, 0.09803922, 1)
+
+[node name="TopBar" type="HBoxContainer" parent="WindowBar" unique_id=627208531]
+layout_mode = 0
+offset_right = 512.0
+offset_bottom = 32.0
+theme_override_constants/separation = 0
+
+[node name="Drag" type="Control" parent="WindowBar/TopBar" unique_id=452937048]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ToTray" type="Button" parent="WindowBar/TopBar" unique_id=386417968]
+custom_minimum_size = Vector2(32, 29.845)
+layout_mode = 2
+icon = ExtResource("7_erw1m")
+flat = true
+expand_icon = true
+
+[node name="Close" type="Button" parent="WindowBar/TopBar" unique_id=1955153391]
+custom_minimum_size = Vector2(32, 29.845)
+layout_mode = 2
+icon = ExtResource("8_w0wra")
+flat = true
+expand_icon = true
+
+[node name="Title" type="HBoxContainer" parent="WindowBar" unique_id=1689451136]
+custom_minimum_size = Vector2(512, 32)
+layout_mode = 0
+offset_right = 512.0
+offset_bottom = 32.0
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="Icon" type="Control" parent="WindowBar/Title" unique_id=167323900]
+custom_minimum_size = Vector2(32, 0)
+layout_mode = 2
+script = ExtResource("9_ibsor")
+texture = ExtResource("10_hc2u7")
+metadata/_custom_type_script = "uid://bgm5etetia1yj"
+
+[node name="Label" type="Label" parent="WindowBar/Title" unique_id=1150034542]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+text = "Cookycord!"
+vertical_alignment = 1
+
+[node name="Overlay" type="ColorRect" parent="." unique_id=523882483]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.60784316)
+script = ExtResource("15_nqfqj")
+
+[node name="Dialog" type="Label" parent="Overlay" unique_id=315479812]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "See File Browser"
+
+[connection signal="pressed" from="WindowBar/TopBar/ToTray" to="WindowBar" method="_on_minimize_pressed"]
+[connection signal="pressed" from="WindowBar/TopBar/Close" to="WindowBar" method="_on_close_pressed"]

@@ -8,7 +8,7 @@
    version="1.1"
    id="svg1"
    inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
-   sodipodi:docname="close.svg"
+   sodipodi:docname="to_tray.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -26,8 +26,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="1.4"
-     inkscape:cx="165"
-     inkscape:cy="237.5"
+     inkscape:cx="250"
+     inkscape:cy="241.07143"
      inkscape:document-units="px"
      inkscape:showpageshadow="false"
      inkscape:pagecheckerboard="true"
@@ -77,12 +77,8 @@
      id="layer1"
      inkscape:label="Layer 1">
     <path
-       style="fill:#ffffff;fill-opacity:0;stroke:#ffffff;stroke-width:8.46667;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:3.8"
-       d="M 33.866668,101.60001 101.60001,33.866668"
-       id="path2" />
-    <path
-       style="fill:#ffffff;fill-opacity:0;stroke:#ffffff;stroke-width:8.46667;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:3.8"
-       d="M 33.866668,33.866668 101.60001,101.60001"
-       id="path3" />
+       style="fill:#000000;fill-opacity:0;stroke:#ffffff;stroke-width:8.46667;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:32"
+       d="M 33.866668,67.733338 67.733338,101.60001 101.60001,67.733337"
+       id="path1" />
   </g>
 </svg>

@@ -1,6 +1,6 @@
 extends Node
 
-var Discord:DiscordRichPresence = DiscordRichPresence.new()
+var Discord = null
 
 var TimeStamp:int = 0
 var CurrentSaveSlot:int = 1
@@ -103,12 +103,7 @@ func onDrag(event: InputEvent) -> void:
 	else:
 		isDraging = false
 
-func getSetting(data:Variant, key:String, default:Variant = "") -> Variant:
-	if data == null:
-		return default
-	if data.has(key):
-		return data.get(key)
-	return default
+
 
 func loadSlot(id:int) -> void:
 	var file = FileAccess.open("slot"+str(id)+".json", FileAccess.READ)
@@ -153,26 +148,7 @@ func saveSlot(id:int) -> void:
 	file.store_string(json)
 	file.close()
 	
-func loadSettings() -> void:
-	var file = FileAccess.open("settings.json", FileAccess.READ)
-	var data:Variant
-	if file == null: data = null
-	else:
-		data = JSON.parse_string(file.get_as_text())
-		file.close()
-	onSelect(getSetting(data, "CurrentSaveSlot", 1))
-	TimeOffset.value = getSetting(data, "TimeOffset", 0)
-	AppID.text = getSetting(data, "AppID")
 
-func saveSettings() -> void:
-	var file = FileAccess.open("settings.json", FileAccess.WRITE_READ)
-	var json:String = JSON.stringify({
-		"CurrentSaveSlot": CurrentSaveSlot,
-		"TimeOffset": TimeOffset.value,
-		"AppID": AppID.text,
-	}, "\t")
-	file.store_string(json)
-	file.close()
 
 func onStart() -> void:
 	if Discord.get_parent() == null:

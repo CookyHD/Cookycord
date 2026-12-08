@@ -1,0 +1,5 @@
+[gd_resource type="Theme" format=3 uid="uid://dinile2rnbday"]
+
+[resource]
+HBoxContainer/constants/separation = 4
+VBoxContainer/constants/separation = 4
